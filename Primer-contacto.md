@@ -14,6 +14,7 @@ $client = new MCS\MWSClient([
 ```
 
 # Comprobar conexion
+Con este fragmento del código comprobamos si podemos acceder a amazon MWS
 ```php
 if ($client->validateCredentials()) {
     // Credentials are valid
