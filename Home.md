@@ -3,5 +3,7 @@ Conectarse con amazon MWS, para realizar actualizaciones en productos como stock
 
 # Indice
 * [[Instalacion]]
-
-
+* [[Primer contacto]]
+* Funciones
+  * [[Peidos | Funciones---Recuperar-pedidos]]
+  * [[Etiquetas | Funciones---Crear-etiqueta-de-envio]]
